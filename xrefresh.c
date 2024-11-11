@@ -60,7 +60,12 @@ SOFTWARE.
 #include <X11/Xlib.h>
 #include <X11/Xutil.h>
 #include <stdlib.h>
+
+#if defined(_MSC_VER)
+#define strcasecmp _stricmp
+#else
 #include <strings.h>
+#endif
 
 static Window win;
 
