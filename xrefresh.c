@@ -228,11 +228,13 @@ main(int argc, char *argv[])
 		delay = ((unsigned long)atol(argv[i])) * 1000000L;
 		continue;
 	    }
-	    else if (isabbreviation ("-version", arg, 1)) {
+	    else if (isabbreviation ("-version", arg, 1) ||
+		     !strcmp("--version", arg)) {
 		puts(PACKAGE_STRING);
 		exit(EXIT_SUCCESS);
-            }
-	    else if (isabbreviation ("-help", arg, 1)) {
+	    }
+	    else if (isabbreviation ("-help", arg, 1) ||
+		     !strcmp("--help", arg)) {
 		Syntax(EXIT_SUCCESS);
 	    } else 
 		unknown_arg (arg);
