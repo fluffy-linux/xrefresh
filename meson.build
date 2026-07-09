@@ -25,7 +25,7 @@
 project(
   'xrefresh',
   'c',
-  version: '1.1.0',
+  version: '1.1.1',
   license: 'MIT-open-group AND SMLNJ',
   license_files: 'COPYING',
   meson_version: '>= 1.1.0',
